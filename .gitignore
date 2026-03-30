@@ -1,0 +1,21 @@
+# 빌드 산출물
+Binaries/
+Build/
+Builds/
+
+# 자동 생성 중간 파일
+Intermediate/
+Plugins/*/Intermediate/
+
+# 캐시
+DerivedDataCache/
+Saved/
+
+# IDE 설정
+.vs/
+.idea/
+*.suo
+*.user
+
+# 썸네일
+Thumbnails/
